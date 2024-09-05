@@ -6,7 +6,6 @@ Todos esses serviços são rodados e configurados dentro de containers do docker
 
 ## Links Rápidos
 
-- [Guia de Instalação](https://github.com/DenisSSell/ProjetoIntegrador/wiki/Instalação)
-- [Uso e Configuração](https://github.com/DenisSSell/ProjetoIntegrador/wiki/Uso-e-configuração)
+- [Guia de Instalação e Uso](https://github.com/DenisSSell/ProjetoIntegrador/wiki/Instalação)
 - [Arquitetura do Sistema](https://github.com/DenisSSell/ProjetoIntegrador/wiki/Arquitetura)
 - [Conclusão](https://github.com/DenisSSell/ProjetoIntegrador/wiki/Conclusão)
