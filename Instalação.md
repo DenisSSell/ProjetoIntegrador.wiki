@@ -6,11 +6,11 @@
 
 ## Passo a Passo
 
-### 1.Clone o repositório:
+### 1. Clone o repositório:
 
 `git clone https://github.com/JoanMateus/Automacao-Backup-Banco-de-dados-`
 
-### 2.Construa as imagens dos containers e prepare o ambiente:
+### 2. Construa as imagens dos containers e prepare o ambiente:
 
 Navegue até cada diretório do Docker (por exemplo, docker_worker) e execute o seguinte comando:
 
@@ -24,7 +24,7 @@ Além disso, crie um volume chamado Samba, que será utilizado para compartilhar
 
 Alternativamente, você pode criar o volume diretamente na interface do Docker Desktop, se estiver utilizando essa ferramenta.
 
-### 3.Execute as imagens dos containers:
+### 3. Execute as imagens dos containers:
 
 Para executar as imagens do Docker individualmente, use o seguinte comando:
 
@@ -36,7 +36,7 @@ No entanto, o arquivo docker-compose.yml já contém todas as informações nece
 
 O parâmetro -d executa todo o processo em segundo plano. Após isso, todos os containers serão iniciados e estarão em execução.
 
-### 4.Acesse a aplicação através do navegador:
+### 4. Acesse a aplicação através do navegador:
 
 Digite a seguinte URL na barra de endereços do seu navegador:
 
