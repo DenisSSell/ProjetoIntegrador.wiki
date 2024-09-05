@@ -11,7 +11,7 @@
 
 git clone https://github.com/JoanMateus/Automacao-Backup-Banco-de-dados-
 
-2. Construa as imagens dos container e prepare o ambiente:
+### 2. Construa as imagens dos container e prepare o ambiente:
 
 Em cada pasta Docker (ex.: docker_worker) execute o seguinte comando
 
@@ -26,7 +26,7 @@ docker volume create Samba
 
 Ou apenas criando diretamente na aplicação Docker Desktop caso esteja utilizando-a.
 
-3. Rodas as imagens dos containers:
+### 3. Rodas as imagens dos containers:
 
 Para rodar todas as imagens do container docker pode-se usar o comando " docker run --name nome-do-container -it imagem-do-container "
 Porém o arquivo docker-compose.yml possui e tem todas as informações necessárias para poder rodar todas as imagens juntas simultaneamente basta apenas usar o seguinte comando:
@@ -35,7 +35,7 @@ docker compose up -d
 
 O parâmetro "-d" tem apenas o objetivo de rodar todo o processo em segundo plano. Após isso, todos os containers serão iniciados e estarão rodando.
 
-4. Acesse a aplicação através do seu navegador:
+### 4. Acesse a aplicação através do seu navegador:
 
 Digite na barra do navegador a seguinte url:
 
