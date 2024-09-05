@@ -44,4 +44,8 @@ Digite a seguinte URL na barra de endereços do seu navegador:
 
 ## Uso
 
-O uso do programa é simples, após acessar a URL referente a interface gráfica do projeto, será bem intuitivo o que se deve fazer. Na interface gráfica haverá a opção de escolher o host ao qual está o servidor de Banco, em seguida qual tipo de banco e qual banco será feito o backup, após isso haverá a opção de qual dia da semana será feito os backups e de que horas. Essas informações serão enviadas para o container o worker, que irá tratar as informações e quando for o dia e a hora de fazer o backup, ele fará tudo automaticamente.
+O uso do programa é simples, após acessar a URL referente a interface gráfica do projeto, será bem intuitivo o que se deve fazer. Na interface gráfica haverá a opção de escolher o host ao qual está o servidor de Banco, em seguida qual tipo de banco e qual banco será feito o backup, após isso haverá a opção de qual dia da semana será feito os backups e de que horas.
+
+![Web](https://github.com/user-attachments/assets/da6a3e57-6a54-474d-8c65-4f730d269c85)
+
+Essas informações serão enviadas para o container o worker, que irá tratar as informações e quando for o dia e a hora de fazer o backup, ele fará tudo automaticamente.
