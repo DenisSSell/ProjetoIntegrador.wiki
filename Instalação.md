@@ -2,43 +2,42 @@
 
 ## Requisitos
 
-- Docker 4.32 ou superior ( Docker Desktop ou o docker instalado através do terminal caso for linux)
-- 
+- Docker 4.32 ou superior: Pode ser o Docker Desktop ou o Docker instalado via terminal (para usuários Linux).
 
 ## Passo a Passo
 
-###  1. Clone o repositório:
+### 1.Clone o repositório:
 
-git clone https://github.com/JoanMateus/Automacao-Backup-Banco-de-dados-
+`git clone https://github.com/JoanMateus/Automacao-Backup-Banco-de-dados-`
 
-### 2. Construa as imagens dos container e prepare o ambiente:
+### 2.Construa as imagens dos containers e prepare o ambiente:
 
-Em cada pasta Docker (ex.: docker_worker) execute o seguinte comando
+Navegue até cada diretório do Docker (por exemplo, docker_worker) e execute o seguinte comando:
 
-docker build -it container .
+`docker build -t nome_do_container .`
 
-Após o "-it" substitua o "container" pelo nome do container referente ao diretório.
-Se o diretório se chama Docker_worker, então o container se chamará worker, importante que seja escrito em minúsculo todos os caracteres.
+Substitua nome_do_container pelo nome do container correspondente ao diretório. Por exemplo, se o diretório for docker_worker, o nome do container deve ser worker. Certifique-se de que todos os caracteres estejam em minúsculas.
 
-Crie também um volume chamado Samba, que será utilizado para compartilhar uma pasta entre todos os containers, aonde todos vão ter as mesmas coisas dentro dessa mesma pasta. Para isso, utilize o comando:
+Além disso, crie um volume chamado Samba, que será utilizado para compartilhar uma pasta entre todos os containers, garantindo que todos tenham acesso ao mesmo conteúdo. Para isso, execute o comando:
 
-docker volume create Samba
+`docker volume create Samba`
 
-Ou apenas criando diretamente na aplicação Docker Desktop caso esteja utilizando-a.
+Alternativamente, você pode criar o volume diretamente na interface do Docker Desktop, se estiver utilizando essa ferramenta.
 
-### 3. Rodas as imagens dos containers:
+### 3.Execute as imagens dos containers:
 
-Para rodar todas as imagens do container docker pode-se usar o comando " docker run --name nome-do-container -it imagem-do-container "
-Porém o arquivo docker-compose.yml possui e tem todas as informações necessárias para poder rodar todas as imagens juntas simultaneamente basta apenas usar o seguinte comando:
+Para executar as imagens do Docker individualmente, use o seguinte comando:
 
-docker compose up -d
+`docker run --name nome_do_container -it nome_da_imagem`
 
-O parâmetro "-d" tem apenas o objetivo de rodar todo o processo em segundo plano. Após isso, todos os containers serão iniciados e estarão rodando.
+No entanto, o arquivo docker-compose.yml já contém todas as informações necessárias para executar todas as imagens simultaneamente. Basta usar o comando:
 
-### 4. Acesse a aplicação através do seu navegador:
+`docker compose up -d`
 
-Digite na barra do navegador a seguinte url:
+O parâmetro -d executa todo o processo em segundo plano. Após isso, todos os containers serão iniciados e estarão em execução.
 
-http://localhost:8080
+### 4.Acesse a aplicação através do navegador:
 
-Nessa pagina Web, haverá onde acontecerá tudo. Da parte de escolher o servidor de banco de dados, qual tipo de banco de dados será escolhido para backup e quando o backup será utilizado.
+Digite a seguinte URL na barra de endereços do seu navegador:
+
+`http://localhost:8080`
