@@ -7,7 +7,7 @@
 
 ## Passo a Passo
 
-# 1. Clone o repositório:
+###  1. Clone o repositório:
 
 git clone https://github.com/JoanMateus/Automacao-Backup-Banco-de-dados-
 
