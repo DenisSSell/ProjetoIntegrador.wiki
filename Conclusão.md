@@ -2,4 +2,4 @@
 
 # Pontos positivos
 
-# Melhorias ao projeto
+# Fatos que atrapalharam
