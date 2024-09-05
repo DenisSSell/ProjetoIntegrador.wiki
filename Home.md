@@ -4,6 +4,6 @@ Este projeto visa automatizar o processo de backups de múltiplos bancos de dado
 
 ## Links Rápidos
 
-- [Guia de Instalação](https://github.com/seuprojeto/wiki/Installation)
+- [Guia de Instalação](https://github.com/seuprojeto/wiki/Instalação)
 - [Uso e Configuração](https://github.com/seuprojeto/wiki/Usage)
 - [Arquitetura do Sistema](https://github.com/seuprojeto/wiki/Architecture)
