@@ -5,5 +5,5 @@ Este projeto visa automatizar o processo de backups de múltiplos bancos de dado
 ## Links Rápidos
 
 - [Guia de Instalação](https://github.com/DenisSSell/ProjetoIntegrador/wiki/Instalação)
-- [Uso e Configuração](https://github.com/seuprojeto/wiki/Usage)
+- [Uso e Configuração](https://github.com/DenisSSell/ProjetoIntegrador/wiki/UsoeConfiguração)
 - [Arquitetura do Sistema](https://github.com/seuprojeto/wiki/Architecture)
